@@ -2640,3 +2640,13 @@ A version in the author's voice, to tune:
 **Possible home:** the end of the XXXXX passage in `conclusion.md` (The Mirror). Nowhere else.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### ZZZZZ. The book carries his love of women, and "what did young me know?" (candidate; added 2026-11-26, author-flagged from the phone desk)
+
+**The author's words (voice memo, lightly cleaned):** *"I want to bring this energy to everything I do. I want it to be in my book... I don't know that the Wolf has this energy in it... But I think it can be. And I don't know if we throw the book out and just do something else because the book's a big tangled mess of great ideas, imperfect. Maybe I should just tell it imperfect... I want to be so much more than that book is... Maybe I should talk about that in the book. What happened to young me? Maybe I didn't know what the fuck he was doing. And he offered his best. And it fucked some shit up. But you learn and you grow. And you ultimately overcome it all and make a great fucking future. Like my dad did. Which now I'm seeing more as a hero than a villain... being a hero isn't being perfect. It's just being committed to growth... Maybe this is a speech I need in my book."*
+
+**Context:** the same afternoon he named his calling as teaching men how to love women (`../RPM/distinctions.md`; Zan Perrion, *The Alabaster Girl*).
+
+**Two candidate moves, his to rule on later:** (1) a passage in the author's voice that the book is offered imperfect, by a younger man doing his best, and that the hero is the one committed to growth, not the perfect one (his dad as the example); (2) whether the book's register should carry his love of women at all, or whether that belongs to a different work. He floated "throw the book out"; that was a passing thought in a big emotional moment, NOT a decision.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
