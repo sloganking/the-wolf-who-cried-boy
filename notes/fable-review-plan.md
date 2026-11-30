@@ -2650,3 +2650,15 @@ A version in the author's voice, to tune:
 **Two candidate moves, his to rule on later:** (1) a passage in the author's voice that the book is offered imperfect, by a younger man doing his best, and that the hero is the one committed to growth, not the perfect one (his dad as the example); (2) whether the book's register should carry his love of women at all, or whether that belongs to a different work. He floated "throw the book out"; that was a passing thought in a big emotional moment, NOT a decision.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### AAAAAA. The ant on the swing: an everyday RAS example a reader can feel in their own body in under a minute (candidate; added 2026-11-30, author-flagged from the phone desk)
+
+**The author's words (voice memo, Nov 30 2026, 1:58pm and 2:00pm AST, on a swing at his parents' house):** *"I was just thinking of the ants in the kitchen and then suddenly in my peripheral view I'm like, 'Oh my god, is there an ant on my swing?' No there's fucking not. It was just visual."* *"Whenever you see a spider and then something touches your hair, you're like, 'Is that a bug? Is that a bug?' ... You start noticing all the little prickly shit on your body that your subconscious would normally filter out ... It's like you've had just as many 'something's touching me' sensations all around your body. You just didn't think it was a bug, so now it's alerting your conscious mind."* *"You ever smack yourself because you're like, 'That must be a fucking bug,' and it wasn't a bug? It was just that you saw a spider like 15 seconds ago, 10 feet away from you."* *"I think that might be the best pre-framing example we have."*
+
+**The bridge he drew to the book's thesis (2:00pm):** *"You perceive bugs that aren't there because you thought they were, or this can also be a conditioning thing from childhood. You perceive scary things, people that will hurt you, because there was one in the past, or you perceive there to be one in the past, and now there aren't any. Instead of smacking your shoulder you smack other people, or get really defensive and aggressive, because you're primed."*
+
+**What it adds to what is already there:** `src/concepts/trauma-and-filters.md` (line ~111) defines the RAS and uses a play-party example (two people, same room, different nights), and line ~335 has "every rustle in the bushes is assumed to be a hungry wolf." Those are observed in other people. The ant is felt in the reader's own skin, and the input demonstrably never changed. Then the turn: the slap at your own shoulder becomes the slap at a person, which is the wolf-cry itself.
+
+**Candidate placement, his call:** beside the RAS definition in trauma-and-filters.md, as the "try it yourself" moment, with the turn closing the paragraph.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
