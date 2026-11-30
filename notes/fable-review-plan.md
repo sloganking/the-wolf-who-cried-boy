@@ -2736,6 +2736,8 @@ A version in the author's voice, to tune:
 
 > **Why read this.** To have more of what you want. More connection, more freedom, more nights that end well, and more fun with the people around you. Seeing clearly is how you get there: every pattern in this book is one you can catch, in yourself first, and every one you catch is a fight that never starts. And if it ever gets heavy, skip to the end. It finishes with a laugh.
 
+**⚠️ v2 also rejected (2:33pm), and the reason is the rule itself:** the closing line ("if it ever gets heavy, skip to the end") pre-frames the state. His words: *"that last line or two feels like that. Pre-frame is just, oh yeah, and it is heavy and you will feel like shit."* (The author's own rule, RPM `memory/dont-pre-frame-a-state.md`, and the ant-on-the-swing lesson in AAAAAA.) **Direction for any later version:** no mention of heaviness at all; show, don't tell, so the intro's own voice is light and playful instead of describing that the book ends in laughter. And he added: *"I don't know if I can write this without me feeling like Mike at the end of [Stranger in a Strange Land]. I'm not there yet."* So this item is **parked until he writes it himself, from that place**. No more desk drafts unless he asks.
+
 **Note:** he said he may not have figured this out yet because he's still upset about parts of it. The draft is written from where the conclusion already arrives, not from where he is on a given day; it's fine for the author to still be on the way there.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
