@@ -2708,6 +2708,8 @@ A version in the author's voice, to tune:
 
 **What follows (desk read):** across a long career, with enough rooms and enough participants, some accusation is close to certain, even with flawless conduct. So the honest advice isn't "do everything right and you'll be safe." It's "do everything right *and* plan for the day a claim lands." That ties to the die in `responsibility.md` (~393: make the die so small that bad luck becomes nearly impossible): conduct shrinks the die, but it never reaches zero. **The three defenses, matched to the audiences:** your own community gets the trust web (the top's safeword, above); the room gets the container's promise and verification protocol (`before-you-facilitate.md`, `before-you-judge.md`); and outsiders who will never know you can't be shielded. The defense there is a community that verifies before it repeats.
 
+**The counterweight the passage needs (desk):** "accusations are inevitable" is also exactly what a real wolf would say. So the answer to the leverage is never to dismiss claims. It is to verify them, which protects the falsely accused and catches the real predator with the same move. Without this line, the section reads as self-defense and loses the survivor-side reader.
+
 **Not in the book yet (desk grep):** nothing says sexuality work carries more accusation leverage than other fields, or that a claim is near-inevitable over a career. `introduction.md` (~50) says trainings don't teach what to do when a witch hunt starts, which is the closest.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
