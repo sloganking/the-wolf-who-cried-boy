@@ -2669,4 +2669,10 @@ A version in the author's voice, to tune:
 
 **Why this half matters for the book:** without it, the passage reads "priming is a defect," and a reader who has been hurt will rightly push back, because their vigilance once saved them. With it, the claim is inarguable: the alarm is a good tool tuned to evidence (ants seen nearby, a real ant pile). It turns into a wolf-cry when it keeps running after the evidence is gone, or was never there. That pairs with the uncheckable-intent half: with people you can't look at your arm, so calibrating the alarm to real evidence (and to friends who see better) is the whole skill.
 
+**His one-line version, 2:08pm (candidate thesis sentence for the passage):** *"Our mind is designed to do false positives a little bit whenever we suspect a positive might be around."* And the cost math behind it: *"The cost is a spider bite or something, right, or an ant or a fire ant bite. It's not that dangerous when you know you can give yourself a little slap... That doesn't cost anything other than paranoia or a momentary 'Oh, it's not an ant,' or you can look at it and see."* *"The problem is when it's things you can't verify, like intent."* He asked whether this makes it too verbose for the book.
+
+**Desk read on length:** not if it is compressed into the turn. The bug case works because both costs are tiny: the false alarm costs a slap, and the check costs a glance. With people both costs flip: the false alarm is a slap at a person (it costs a relationship, a reputation), and there is no glance that settles it. Same alarm, opposite economics; that one sentence carries the whole extension. Desk draft, his to rewrite:
+
+> Your mind is built to throw a few false alarms whenever it suspects something's near. With bugs that's a great deal: a false alarm costs you a slap, and checking costs you a glance. With people, both prices flip. A false alarm is a slap at a person, and there is no glance that tells you what someone meant.
+
 **Status: CANDIDATE, his call. Nothing in `src/`.**
