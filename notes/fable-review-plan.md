@@ -2730,6 +2730,12 @@ A version in the author's voice, to tune:
 
 > **What the seeing is for.** This book shows you how good people hurt each other, and how often the one called the monster is the one who was wronged. Knowing that isn't the prize. Someone who learns every way the world is unjust and stops there has traded one blindness for a heavier one. Read it for what you'll be able to do: catch your own stories before they cost someone, hold steady when a room turns, and leave the people around you a little better off. If it ever starts reading like proof that people are terrible, jump to [How to Carry What You See](./conclusion.md#how-to-carry-what-you-see). The book ends in laughter on purpose.
 
+**⚠️ That draft was REJECTED by the author (2:31pm):** *"Something about the proposed quoted thing just reads as fucking depressing and dreary to me, so absolutely not on those words. The idea is still there."* Desk's read on why: it opened on the injustice ("how good people hurt each other", "a heavier blindness", "proof that people are terrible"), so it made the exact mistake it warned against, parking the reader's attention on the dark slice. Any next version leads with what the reader gets (power, freedom, more of what they want, more fun with the people around them) and mentions the dark material at most in passing.
+
+**Desk draft v2, his to rewrite:**
+
+> **Why read this.** To have more of what you want. More connection, more freedom, more nights that end well, and more fun with the people around you. Seeing clearly is how you get there: every pattern in this book is one you can catch, in yourself first, and every one you catch is a fight that never starts. And if it ever gets heavy, skip to the end. It finishes with a laugh.
+
 **Note:** he said he may not have figured this out yet because he's still upset about parts of it. The draft is written from where the conclusion already arrives, not from where he is on a given day; it's fine for the author to still be on the way there.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
