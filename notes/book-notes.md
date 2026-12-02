@@ -217,3 +217,17 @@ Working notes for content to add, refine, or research.
 **Key insight to communicate:**
 
 > "They can attack your reputation. They can't control your life. You still have choices. The victim feeling comes from not seeing those choices — not from the attack itself."
+
+---
+
+## Candidate: mythic science, for "You Don't Need to Wake Everyone Up" (Dec 2, 2026)
+
+**Location:** `src/concepts/what-clear-eyes-are-for.md` → "You Don't Need to Wake Everyone Up" (kin: "Nobody Wants Truth from Someone Who Ignores Their Customs")
+
+**Status:** author-originated idea, not yet written into the chapter. He writes it when he's there.
+
+His words (Dec 2, 2026): *"on the lesson you don't have to wake everyone up, sometimes you just use the mythic science. If someone's not open to sterile silence, but they are open to mythic science, then using mythic science is a way of being polite and value-adding within their culture and delivering the same outcome-creating tools like value just in a wrapper that they appreciate and value."*
+
+The frame under it: the finding (do X, get Y) is real; the reason given for it is a story. **Martian science** holds the made-up reason as a theory waiting on proof; **mythic science** builds on it as an assumption, and the mythos is marketing: it spreads where a textbook would not. Pointer: `../RPM/distinctions.md` ("YOU DON'T NEED TO KNOW WHY TO KNOW WHAT WORKS", and his Aug 31 entry "THE MAGIC IS THE SUGAR IN THE DRINK").
+
+The line to keep if it goes in (desk note): speak in their mythos, never claim a belief you don't hold. "In your tradition, prayer does this, try it" is translation; "God told me you should" is a lie, and when it surfaces the tools go down with the trust. Test: could you say out loud what you're doing and still be welcome?
