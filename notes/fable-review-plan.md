@@ -2770,6 +2770,8 @@ A version in the author's voice, to tune:
 >
 > It was a threat that could only be afforded as a threat. Kept as a threat, it ran the room. Carried out, it would have brought in the first people that day whose job was to check.
 
+**A line the author marked as a keeper (2026-12-07, ~8:58am PHX, "I love that line"):** "He was safe only as long as nobody checked, and he threatened to summon the people whose job it is to check. A threat he could only afford as a threat."
+
 **The law, sized (desk look-up, 2026-12-07; California as the book's worked example; not legal advice; owed to `legal-references.md` when the passage is written).**
 - **The author:** no realistic path to an arrest or a charge. Sexual battery needs a touch done for arousal, gratification or abuse; an accident is outside the crime, and the only person it happened to says so. (Already verified in `legal-references.md`, the intent entry.)
 - **The caller:** a threat to kill, said to be taken seriously, that leaves the person in sustained fear, is Penal Code 422. It is a wobbler: misdemeanor up to a year in county jail, felony up to three years in prison and a strike. Fear lasting beyond a moment counts; a conditional threat can count; a room of witnesses removes the usual proof problem. Statute: https://law.justia.com/codes/california/code-pen/part-1/title-11-5/section-422 . Elements: People v. Toledo (2001), https://scocal.stanford.edu/opinion/people-v-toledo-32222 .
