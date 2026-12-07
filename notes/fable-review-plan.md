@@ -2779,3 +2779,19 @@ A version in the author's voice, to tune:
 - **So the book-safe claim is exposure, not outcome:** the caller would have been dialing the only people in the building whose job is to check, with a room full of witnesses to the only crime in it. Do not promise the reader an arrest. Officers arrive with filters too (`where-the-police-fit.md` already says so).
 
 **Open for him.** (a) Episode and speaker for the *VisionQuest* line. (b) Whether the threatened reader gets a line to say ("Call them. I'll wait."). The desk leans yes as a thought and no as a script: with someone making death threats, the book's own order is safety first, leave, report after. (c) His sign-off on any new detail of what was said (item 7). (d) A lawyer reads this passage before print (CCCC item 5).
+
+### EEEEEE. "We demonstrate our expertise by the questions that we ask": the quote for becoming qualified to judge (candidate; added 2026-12-07, author-originated from the phone desk, ~12:22pm AST)
+
+**His ask, in his words.** "expertise is shown by the questions we ask or demonstrated by the questions we ask. And I want to put that in a book on the part about becoming qualified to judge. I don't know if it's the ending of that chapter or something else ... And then, you know, I might lead with my own voice after it saying like, ask no questions, have no expertise, and create and call for all the consequences of that."
+
+**The quote, exact, and its source.** "We demonstrate our expertise by the questions that we ask." Chris Do, founder of The Futur, on how his team won commercial bids (https://youtu.be/YxF_B0RMANQ?t=1100, at 18:20). He credits the root to John Demartini: "The quality of your life depends on the quality of questions you ask."
+
+**Desk recommendation: right after the checklist in `before-you-judge.md` → *Are You a Qualified Source?*,** between the table and "If you answered 'no' to these, your opinion is unqualified." The reader has just run five questions on themselves; the quote names what they just did, and the "unqualified" line then lands as the cost of skipping them. Second choice: as the epigraph opening that section.
+
+**Why not the chapter's ending.** The chapter already ends on the author's own standard ("Before I judge, I need to know. Before I know, I need to verify..."). A borrowed quote there competes with his line instead of setting it up.
+
+**The opposite, checked.** Chris Do said it about sales, where questions prove expertise to a buyer. In this chapter the claim is stronger and needs no stretch: the questions are not a display of qualification, they are the qualification. Someone who asks nothing can still be right, but only by accident (`appropriate-response.md` → *"But I Was Right"*).
+
+**His follow-on line, a desk tightening for him to keep or drop (beats, not copy):** "Ask no questions and you have no expertise. You will still have a verdict, and every consequence it causes is yours."
+
+**Kin already in the book:** *Ask Better Questions* (`responsibility.md`, Tony Robbins), and Narrative Lock's first signal, motive attribution ("A curious person says 'you did X — why?' and waits for the answer"), which is this quote's mirror.
