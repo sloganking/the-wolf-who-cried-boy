@@ -2795,3 +2795,15 @@ A version in the author's voice, to tune:
 **His follow-on line, a desk tightening for him to keep or drop (beats, not copy):** "Ask no questions and you have no expertise. You will still have a verdict, and every consequence it causes is yours."
 
 **Kin already in the book:** *Ask Better Questions* (`responsibility.md`, Tony Robbins), and Narrative Lock's first signal, motive attribution ("A curious person says 'you did X — why?' and waits for the answer"), which is this quote's mirror.
+
+---
+
+### FFFFFF. Proximity zero (TO DO for review, candidate only, author idea, 2026-12-13)
+
+**Some types of crazy you can't see until you're really close up.**
+
+Two people can tell the truth about the same person. “We've always gotten along.” “We couldn't get through a day together.” Before you decide who's exaggerating, ask each of them, **“What have you actually had to work out together?”**
+
+A pleasant visit can tell you a lot about the visit. Sharing a kitchen gives you a different question. What happens when you agree on something tonight and the same problem is back tomorrow morning? That's what the author means by “proximity zero.” The word “crazy” can make the reader point at somebody else. Give the reader a turn in the mirror, too. What would somebody have to share with me before they saw the part of me my friends never see?
+
+**Two possible stories, neither selected.** One follows an observer who changes their mind after sharing everyday responsibilities with someone they knew casually. The other follows the author from easy online company to a very different impression on the first day in person. Either could fit the question of what qualifies a witness to judge. Keep the line open for review. If the scene would identify anyone to a mutual friend, use a made-up example or let the question stand alone.
