@@ -2807,3 +2807,19 @@ Two people can tell the truth about the same person. “We've always gotten alon
 A pleasant visit can tell you a lot about the visit. Sharing a kitchen gives you a different question. What happens when you agree on something tonight and the same problem is back tomorrow morning? That's what the author means by “proximity zero.” The word “crazy” can make the reader point at somebody else. Give the reader a turn in the mirror, too. What would somebody have to share with me before they saw the part of me my friends never see?
 
 **Two possible stories, neither selected.** One follows an observer who changes their mind after sharing everyday responsibilities with someone they knew casually. The other follows the author from easy online company to a very different impression on the first day in person. Either could fit the question of what qualifies a witness to judge. Keep the line open for review. If the scene would identify anyone to a mutual friend, use a made-up example or let the question stand alone.
+
+### GGGGGG. Why does anyone listen? Because they think it will help them survive (candidate; added 2026-12-23, author-originated from the phone desk, ~6:23pm EST)
+
+**The author's words, while listening to chapter 1 of *Building a StoryBrand 2.0* (Donald Miller):** *"When writing my own book if I want people to listen, I think this is the tech that needs to go into it. Why does anyone listen? Because they think you're going to help them survive and I don't know that my book is business-positioned like that right now. Might be the opposite."* And: *"who cares if it doesn't help my survival? I'm not sure how much my book does that for people reading it."*
+
+**Miller's test:** a product has to help people "survive, thrive, be accepted, find love, achieve an aspirational identity, or bond with a tribe that will defend them physically and socially." The customer is the hero; the author is the guide.
+
+**Desk read (introduction and *The Rescue That Made Me See* read whole, start of *Why Rescuers Are Dangerous*, contents page; rest of the manuscript NOT loaded):**
+
+- **The survival value is in the book.** Acceptance, love and a tribe that defends you are its subject. "If something just happened" and "If your team is in active crisis" in `introduction.md` are direct help for a reader in trouble.
+- **The order works against it.** In `introduction.md` the reader meets the note on this version, then the author's own mission ("I set out to become the one who helps make them safe"), then "People are messy." The first line about the reader's own life ("They run *your* life") comes after that, and "If something just happened" sits far down the page.
+- **The opposite, also true:** a book is not a homepage. *The Rescue That Made Me See* is a survival story, and it earns the author the guide's seat. Reorder before cutting.
+
+**Limits from earlier items:** CCCCCC (no mention of heaviness; lead with what the reader gets; no desk drafts of this passage unless the author asks). SSSSS already holds an answer in his words, from the pleasure side. Miller's fear-appeal chapter is not to be used.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
