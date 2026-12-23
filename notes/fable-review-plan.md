@@ -2820,6 +2820,12 @@ A pleasant visit can tell you a lot about the visit. Sharing a kitchen gives you
 - **The order works against it.** In `introduction.md` the reader meets the note on this version, then the author's own mission ("I set out to become the one who helps make them safe"), then "People are messy." The first line about the reader's own life ("They run *your* life") comes after that, and "If something just happened" sits far down the page.
 - **The opposite, also true:** a book is not a homepage. *The Rescue That Made Me See* is a survival story, and it earns the author the guide's seat. Reorder before cutting.
 
+**Second look, with the whole StoryBrand book loaded (same evening):**
+
+- **The closest match is Nicole Burke (chapter 2).** Her mission was to make gardening ordinary. Miller's answer: "It wasn't her customers' mission." Her fix was to own the customer's problem, starting a garden. The introduction's "raise the standard" line is the same kind of line: true, and the author's.
+- **The villain (chapter 5) should be a root source, relatable, singular and real.** This book already has one: certainty. It is not a kind of person, so any reader can fight it without being accused.
+- **The author's story stays, trimmed to its job (chapter 6):** tell the parts that show care for the reader and competence to help.
+
 **Limits from earlier items:** CCCCCC (no mention of heaviness; lead with what the reader gets; no desk drafts of this passage unless the author asks). SSSSS already holds an answer in his words, from the pleasure side. Miller's fear-appeal chapter is not to be used.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
