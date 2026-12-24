@@ -2828,4 +2828,53 @@ A pleasant visit can tell you a lot about the visit. Sharing a kitchen gives you
 
 **Limits from earlier items:** CCCCCC (no mention of heaviness; lead with what the reader gets; no desk drafts of this passage unless the author asks). SSSSS already holds an answer in his words, from the pleasure side. Miller's fear-appeal chapter is not to be used.
 
+**Third look, with the WHOLE manuscript and the whole StoryBrand book loaded together (Dec 23, 2026, evening). This one replaces the two reads above where they differ.**
+
+- **Villain: holds from first page to last, and it has two faces.** Certainty about someone else (*The Rescue That Made Me See*: "The problem was that he was sure"; the Inquisitor; Narrative Lock) and certainty about yourself (*Invisible Patterns*, Narrative Lock on Yourself: "I can't"). The second face is what joins the fawning half to the accusation half. Without it they read as two books.
+- **Hero: at least four.** The person who erred, the person who was wronged, the person who fawns, the facilitator. The introduction lists four audiences and gives several reading routes. Miller asks for one hero with one want.
+- **The want is in the book, late.** The plainest statement of what the reader gets is "safe because you can handle whatever the world brings" (*When You've Been Wronged*, about 12.6 hours in at the audiobook's pace), and again in the conclusion (about 17.6 hours). Miller wants the hero's want clear in the first 15 to 20 minutes.
+- **Problem, three levels:** outside, something went wrong between people; inside, "can I handle this, and am I bad?"; the ought, that nobody should be treated as a label.
+- **Guide: strongest where the author shows his own error with the lesson already learned.** *She Told Me Everything*, the hickey, the ritual he built and then skipped, the hard boundary he held. **Weakest where the account is still open:** *My Own Power Debt* ("The collection is still in progress"). In a short edition that incident is told once, for what it teaches the reader.
+- **Plan: many.** Four questions, six steps, seven steps, three sentences, and 82 glossary entries. Miller recommends three to six steps. Four of the book's own tools already make one plan: check the story (Notice, Feel, Story), size it (Severity), hold your ground (Show Your Humanity), make it right (Repair).
+- **Stakes: strong.** "Some fawners never explode. They just die."
+- **Success: the obligatory scene is missing.** The room that turns on someone is opened early and never closed by a real scene in which somebody turns it back. *Practice Saying Yes to Your Own Desire* closes the inner problem beautifully. The outer one stays open.
+- **From / to:** from scared of the room, to the steady one in it.
+- **Controlling idea, already written:** "There is no greater danger than being certain you're right."
+- **The same explanation, repeated:** the line about not being available to be spoken to this way is taught in five chapters: *Own Your Part*, *I Made a Mistake*, *When You've Been Wronged*, *When Things Go Wrong*, *Guiding Public Repair*.
+- **The opposite, also true:** a book is not a sales page. The passages that hold best are the long, particular ones. Cut explanations before stories.
+
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+---
+
+### HHHHHH. A six-hour edition shaped by StoryBrand (candidate; added 2026-12-23, author-originated from the phone desk, ~6:58pm EST; updates the length target in item G)
+
+**The author's words:** *"I would like to make my book I'm writing like 6 hours long"*, molded "around this story brand ideas", with "the expanded stuff somewhere else": *"boil it down to the super valuable core parts and keep people's attention."*
+
+**Size today:** 183,808 words, about 18.3 hours at the audiobook's 167 words a minute. Six hours is about 60,000 words. Item G's print target was 90,000 to 110,000.
+
+**Where everything goes:** the web book stays whole (item G, one corpus, three renderings). The facilitator chapters become the field guide. The six-hour edition is retold from one spine, not trimmed line by line, because every page has already had a tightening pass.
+
+**Moving whole parts out comes first:** facilitators 4.3 h, reference 0.7 h, most of Before You Play 0.7 h. That leaves about 12.6 hours, which is then cut by about half.
+
+| Part | Now (words) | Six-hour edition | What happens |
+|---|---|---|---|
+| Opening: introduction, *The Rescue*, *Why Rescuers Are Dangerous* | 9,982 | 6,000 | *The Rescue* stays whole. Introduction to about 1,000. One case study, not three |
+| What's Running You | 21,810 | 12,500 | Keep *She Told Me Everything* whole, brown and red, fear creates what it fears, Narrative Lock both ways |
+| Seeing Clearly | 9,625 | 6,000 | Severity and Notice, Feel, Story nearly whole; popcorn, the hickey, the skipped ritual |
+| Taking Responsibility | 13,286 | 6,000 | Your part and theirs in one chapter; top and bottom vulnerability |
+| The Patterns | 23,856 | 10,000 | Six weeks, the reverse bike, the first party, hiding the wound, the gift of no, the trust question |
+| Before You Play | 8,358 | 1,500 | The hard-boundary story and "are we aligned for friction?"; the full checklist lives online |
+| When Something Goes Wrong | 40,254 | 15,000 | Told once from each chair: you erred, you were wronged, you watched |
+| For Facilitators | 42,867 | 0 | Field guide |
+| End | 7,116 | 3,000 | *Harmless Is Not Peaceful* and "Why not you?" |
+| Reference and author page | 6,654 | 0 | Online |
+| **Total** | **183,808** | **60,000** | **about 6 hours** |
+
+The targets are the desk's estimates from one full read, not a tested edit.
+
+**Protect:** the same mechanism seen from a different chair (item G's second rule). **Cut:** the same explanation taught again.
+
+**The cost:** this is a rewrite. The standing rule stays: too long is better than lobotomized, which is why the web book is untouched.
+
+**Status: CANDIDATE, his call on the shape first. Nothing in `src/`.**
