@@ -2878,3 +2878,21 @@ The targets are the desk's estimates from one full read, not a tested edit.
 **The cost:** this is a rewrite. The standing rule stays: too long is better than lobotomized, which is why the web book is untouched.
 
 **Status: CANDIDATE, his call on the shape first. Nothing in `src/`.**
+
+### IIIIII. "You can survive that way, but you'll never thrive": what staying quiet costs the facilitator (candidate; added 2026-12-24, author-originated from the phone desk, ~10:17pm EST, while watching *Tron: Ares*)
+
+**The author's words (voice memo, close to verbatim):** the line that came to mind, *"it's not required for survival, it is required for surviving"* (as transcribed; "thriving" is likely what he said or meant, asked, not confirmed). *"This whole film, Ares is willing to risk his life to achieve his values."* On persuading people who won't choose it: *"they have to choose themselves. But I think that's a good argument ... to point to people like that, it's just like, you're right, you can cower as a facilitator, and not stand up to righteous predators, and allow ... a culture of punishment to take place in your, like, containers. And you'll probably survive as a facilitator."* *"You're making it riskier for yourself when you don't stand up to them [at] the beginning. Like, there's more chances where you need to stand up, because you didn't the first time."* *"You're never going to reliably create containers that uphold your values, that feel good to you. You're never going to get a loyal fan base that sees that, oh shit, you stand up when it fucking matters. And then they stand behind you hard ... And they trust you to do that."* *"It killed trust with anyone who saw ... through the delusion and saw clearly. You can survive that way, but you'll never thrive. That's a theory anyway."* On the ones who get big: *"some people might call that thriving, it's not in alignment with yourself."*
+
+**On the book's framing, his:** *"I think my book was previously framed wrongly, in a way of ... showing people why they want to do something, persuasion. But not all of them do ... they have to choose themselves."*
+
+**What the book already has (desk read of `before-you-facilitate.md` ~575 to 640, not the whole manuscript):** why facilitator silence is different, the three fears, "When Fear Decides Who Gets Protected" (the cost lands on the individual), the warning signs, and what should happen instead. **What it lacks:** what silence costs the facilitator. Every cost named there lands on somebody else.
+
+**Why it works (desk read):** it opens by agreeing. "You're right, you'll probably survive" grants the fear its true part, so there is nothing to defend. It also answers GGGGGG (people listen when they think it helps them survive): it names survival, grants it, and asks for more.
+
+**The guard, from BBBBBB (malice can pay):** "never thrive" as a law of nature is false on its face for a reader who knows a big, successful facilitator who looks away. The claim that holds: you can keep the career; you can't keep the values, or the people who trust you when it counts.
+
+**Candidate placement, his call:** a short section in `before-you-facilitate.md` between "When Fear Decides Who Gets Protected" and "Warning Signs You're Fawning Instead of Facilitating." Kin: OOOOO (one unrefused no brings the next), GGGGG (when threats run the container), the trust shield in BBBBBB.
+
+**Privacy:** no names. The real case behind it stays in the private notes.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
