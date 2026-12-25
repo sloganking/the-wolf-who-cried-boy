@@ -2893,6 +2893,20 @@ The targets are the desk's estimates from one full read, not a tested edit.
 
 **Candidate placement, his call:** a short section in `before-you-facilitate.md` between "When Fear Decides Who Gets Protected" and "Warning Signs You're Fawning Instead of Facilitating." Kin: OOOOO (one unrefused no brings the next), GGGGG (when threats run the container), the trust shield in BBBBBB.
 
-**Privacy:** no names. The real case behind it stays in the private notes.
+**First draft of the passage (desk wording, built from the author's lines; his to change or throw out):**
+
+> ### You'll Probably Survive
+>
+> You're right. You can stay quiet. You can let the angriest person run the room, and you'll probably still have a career. The next day will come. So will the next container.
+>
+> But look at what you kept. The person who scared you now knows that it works. You'll have to face them again, or someone like them, with less ground under you than you had the first time.
+>
+> And the people who saw clearly saw you, too. They know what you do when it matters. They probably won't say anything. They'll just stop trusting you with it.
+>
+> Now think of the facilitator who stood up once, shaking, and said no in front of everyone. The people who watched that will stand behind them for years.
+>
+> You can survive the first way. I don't think you can build anything you love there.
+
+**Privacy:** no names, and the passage is written to any facilitator. It adds no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
