@@ -2922,3 +2922,32 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 **Privacy:** no names and no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### KKKKKK. "Platformed": the one word for handing a righteous predator the room, uncontested (author wants it in the book; added 2026-12-30, author-originated from the phone desk, 11:56pm London; desk read of `before-you-facilitate.md` and `power-dynamics.md` sections, whole manuscript NOT loaded)
+
+**The author's language:** a facilitator *platforms* a righteous predator when they give them *"a platform to speak ... uncontested."* *"That's the language I would put in my book."* He asked whether "deplatform" is a real term.
+
+**Is it already common tongue?** Yes. "Platforming" someone means giving them a stage and an audience, and "deplatforming" means taking it away. Both are mostly used about media, campuses and social networks. Using it for a facilitator and a circle is the fresh part, and most readers will get it with no definition.
+
+**What the book already has:** the act, without the name. `before-you-facilitate.md` says "instead of giving them a stage," "don't give the righteous predator a stage," and "a public trial run by the angriest person in the room."
+
+**What the word adds:**
+- **It makes silence something a facilitator DID.** "Didn't stop them" sounds like nothing happened. "Platformed them" names an act, with a person who did it.
+- **It fits all three moments that section already describes:** before the group gathers, during the public processing, and after.
+- **"Uncontested" carries the weight.** Letting an angry person speak isn't the harm. Letting threats and accusations stand with no answer from the one person the room is watching is.
+
+**Candidate placement, his call:** name it in `before-you-facilitate.md`, at the end of "Why Facilitator Silence Is Different," then use the word again in "Handle it privately first." A short glossary entry, **Platforming**, beside Righteous Predator.
+
+**First draft (desk wording around his word; his to change or throw out):**
+
+> There's a word for this. You *platformed* them. You gave someone who was making threats a room, an audience, and your silence. You may never have agreed with a word of it. But you were the one person who could contest it, and the room watched you not do it.
+
+**Two guards:**
+- "Deplatform" carries a political fight with it. "Platformed" does the job alone, so the book doesn't need its opposite. What a facilitator does instead already has a plain name: set the boundary, or contest it.
+- Keep it on the uncontested harm, so nobody reads it as "never let an upset person speak in front of the group." `guiding-public-repair.md` shows that done well.
+
+**Kin:** GGGGG (when threats run the container), OOOOO (one unrefused no brings the next), IIIIII (what staying quiet costs the facilitator).
+
+**Privacy:** no names, and the passage is written to any facilitator. It adds no facts about a real event.
+
+**Status: OPEN. He wants the language in; the wording and the place are his call. Nothing in `src/`.**
