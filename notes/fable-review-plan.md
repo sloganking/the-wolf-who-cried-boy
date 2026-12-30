@@ -2910,3 +2910,15 @@ The targets are the desk's estimates from one full read, not a tested edit.
 **Privacy:** no names, and the passage is written to any facilitator. It adds no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### JJJJJJ. "They wanted it to be your fault more than they wanted it fixed" (candidate; added 2026-12-30, from the phone desk)
+
+His words on the line: *"That's a great line. I would almost highlight that in a book or something."* The wording is the desk's, not his, so it is his call whether it goes in and in whose words. He links it to Landmark's idea of wanting to be right.
+
+**Where it could sit:** `src/concepts/why-helping-is-hard.md`, in Talk For, Not About. That section says a request for next time solves the problem if they agree. This names what a refusal can show: do they reach for the fix, or go back to the fault?
+
+**Keep honest:** one refusal on a bad day is not a character, and the passage should turn the test on the reader first.
+
+**Privacy:** no names and no facts about a real event.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
