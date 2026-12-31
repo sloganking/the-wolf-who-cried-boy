@@ -2968,3 +2968,21 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 **Privacy:** no names and no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### MMMMMM. "You can't plan for all the contingencies": a section on why you learn people by living with them (candidate; added 2026-12-31, author-originated from the phone desk, 11:37pm London; whole manuscript NOT loaded)
+
+**The author's idea:** the line is a section title. The point under it: nobody can work out ahead of time everything that could go wrong between two people. You live it, you meet something you had no idea could happen, and next time you remember it. His example is learning that a room can have boundaries, which he had never thought of until he ran into one.
+
+**What it could add:** it takes the shame out of a first miss. Not knowing a kind of boundary exists is different from ignoring one, and the reader can hold both people as reasonable.
+
+**The guard:** it covers the first time. Once somebody has told you, it's no longer something you couldn't have planned for, so a repeat is a different matter. See `severity.md` on patterns.
+
+**Credit:** the sentence is Myron Golden's, from a talk published Dec 28, 2026, right after he cites Mike Tyson's line about plans. Quote and credit him if it's printed as his sentence.
+
+**Kin:** LLLLLL (another boundary the author hadn't thought of as one).
+
+**Placement and whether it's a blog post first:** his call. A post on the same story is already in his ideas.
+
+**Privacy:** no names and no facts about a real event.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
