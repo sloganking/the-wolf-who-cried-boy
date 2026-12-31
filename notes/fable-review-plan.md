@@ -4,6 +4,7 @@
 
 **Naming rule for this file and all tracked files:** roles and patterns only, never real names of private individuals or of anyone's role in real incidents. Details that need names live in `wiki/.private-context.md` (gitignored) and the private RPM repo.
 
+**Whose words go in this file (it is public):** write each item in your own words. What the author typed in chat stays verbatim in the private RPM repo and comes here only with the link to the message where he asked for that. When his wording is itself the good part, say so and give the plain link to his message.
 
 ---
 
