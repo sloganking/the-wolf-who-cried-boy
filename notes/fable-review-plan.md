@@ -2951,3 +2951,19 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 **Privacy:** no names, and the passage is written to any facilitator. It adds no facts about a real event.
 
 **Status: OPEN. He wants the language in; the wording and the place are his call. Nothing in `src/`.**
+
+### LLLLLL. "I'm not going to feel my emotions" as a boundary, and "what am I committed to being?" (candidate; added 2026-12-31, author-originated from the phone desk; whole manuscript NOT loaded)
+
+**The author's idea:** choosing not to feel your emotions with somebody can be a boundary like any other. You can make one serving offer, an invitation to try, and if it's a no, that's it. He hadn't thought of it as a boundary before, and said it might be relevant to the book. He also named a question for it: *"what am I really committed to being?"*
+
+**What it adds (desk read of passages in `repair.md` and `own-your-part.md`, not the whole book):** the repair chapters mostly assume both people will talk about what happened. This names the person who won't, without making them wrong.
+
+**The guard:** a boundary about your own feelings covers you. It doesn't excuse how you treat the other person, and they're still free to say this doesn't work for me.
+
+**The second question** turns the reader from "how was I treated?" to "who do I want to be here?" It needs `healing-fawning.md` beside it, so a fawner doesn't hear "be whoever they need."
+
+**Candidate placement, his call:** `own-your-part.md`, or beside the part of `repair.md` about repair the other person won't join.
+
+**Privacy:** no names and no facts about a real event.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
