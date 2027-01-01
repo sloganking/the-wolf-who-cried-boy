@@ -2986,3 +2986,21 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 **Privacy:** no names and no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### NNNNNN. "Askable": some people aren't in a state to answer a question straight (candidate; added 2027-01-01, author-originated from the phone desk, ~9:43pm London; whole manuscript loaded)
+
+**The idea is the author's. The word is the desk's suggestion and he hasn't picked it yet.**
+
+**The gap it fills:** the book tells the reader to verify a story by asking the person. It doesn't say what to do when the person can't give a straight answer right now, because they're angry, scared or protecting themselves. Asking still produces words. Those words just can't confirm or clear the story.
+
+**How it differs from what's there:** narrative lock is about what gets in, when new information can't reach somebody. This is about what comes out. Someone can be one without the other.
+
+**The guard it needs:** if they aren't askable, the honest answer is "I don't know yet." It must never become a way to let your own story win, to skip asking, or to dismiss somebody's no. An accuser could use it on the accused in exactly that way.
+
+**Source to cite beside it:** Tony Robbins, talking to a couple: "when people are in a fearful state, they do not communicate well." [Video, from 20:21](https://youtu.be/zPVVF7Wj7no?t=1221). He names the state; the distinction about whether an answer can be trusted is the author's.
+
+**Where it could go:** `before-you-judge.md`, "When You Can't Verify," which already covers an inconclusive check and doesn't name this cause. Second choice: beside `invisible-patterns.md`, "Narrative Lock."
+
+**Privacy:** no names and no facts about a real event.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
