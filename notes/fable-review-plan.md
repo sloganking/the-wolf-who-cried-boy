@@ -3004,3 +3004,32 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 **Privacy:** no names and no facts about a real event.
 
 **Status: CANDIDATE, his call. Nothing in `src/`.**
+
+### OOOOOO. "Mutual repair": a name for something the book already teaches (candidate; added 2027-01-02, author-originated from the phone desk, ~6:37pm London; whole manuscript loaded)
+
+**The idea is the author's, and so is the name.** One person does something that hurts. The other gets upset and does something back that is too much. Both hurts get repaired. He is open to that, and not open to a repair where one person owns everything and the other owns nothing. One-sided is fine when only one person did harm.
+
+**What the book already has (desk read, whole manuscript):**
+
+- `when-youve-been-wronged.md`, "Repair Goes Both Ways": two wounds, two repairs, two conversations. This is the fullest version.
+- `repair.md`, "Real Repair Is Mutual": one-sided extraction, and when one-sided amends works fine.
+- `i-made-a-mistake.md`, "In the Moment": both repairs need to happen, and the order isn't fixed.
+- `guiding-public-repair.md`, "What Fake Resolution Looks Like": one person took zero responsibility.
+- `own-your-part.md`: real repair requires both people owning their parts.
+
+**The gap:** the phrase "mutual repair" appears nowhere. The glossary has "Real Repair vs Fake Resolution" but no name a reader could say out loud in a conflict. The Lessons page has no line for it either.
+
+**Why it may be a cornerstone (desk's read, his call):** it follows straight from the sentence the book calls its core insight, that your response has its own severity. If a response can do harm, a response can need repair. Mostly the book uses that idea to say "don't over-respond." This is what comes after you already did.
+
+**Smallest version, no new chapter:**
+
+1. A glossary entry. Proposed: "**Mutual Repair**: When both people caused harm, usually one by the mistake and the other by the response, each harm gets its own repair. Not a trade, and not 'we both messed up, let's move on.' One-sided repair is fine when only one person did harm."
+2. Use the name in the two sections that already teach it, and link them to each other.
+3. One sentence in `severity.md`, "Your Response Has a Severity": if your response did harm, it needs its own repair.
+4. One line in The Lessons, and a sayable sentence in Quick Reference, "Language of Clear Sight": "I'm open to a mutual repair. I'm not open to a one-sided one."
+
+**Guards:** (1) Responsibility stays unconditional. The reader owns their part either way; only the repair depends on the other person. (2) Someone who did serious harm could misuse it, to demand an apology for a proportional reaction. Anger that fits what happened owes nothing. Only the part that was too much does.
+
+**Privacy:** no names and no facts about a real event.
+
+**Status: CANDIDATE, his call. Nothing in `src/`.**
