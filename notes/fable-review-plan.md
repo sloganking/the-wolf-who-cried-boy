@@ -3019,7 +3019,7 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 
 **The gap:** the phrase "mutual repair" appears nowhere. The glossary has "Real Repair vs Fake Resolution" but no name a reader could say out loud in a conflict. The Lessons page has no line for it either.
 
-**Why it may be a cornerstone (desk's read, his call):** it follows straight from the sentence the book calls its core insight, that your response has its own severity. If a response can do harm, a response can need repair. Mostly the book uses that idea to say "don't over-respond." This is what comes after you already did.
+**Why it may be a cornerstone (desk's read, his call):** it follows straight from the sentence the book calls its core insight, that your response has its own severity. If a response can do harm, a response can need repair. Mostly the book uses that idea to say "don't over-respond." This is what comes after you already did. It also completes a family the book already has: `all-power-is-mutual.md` says power is mutual and vulnerability is mutual. Repair being mutual is the third, and a link there would make it read as a pillar instead of one more term.
 
 **Smallest version, no new chapter:**
 
@@ -3028,7 +3028,7 @@ His words on the line: *"That's a great line. I would almost highlight that in a
 3. One sentence in `severity.md`, "Your Response Has a Severity": if your response did harm, it needs its own repair.
 4. One line in The Lessons, and a sayable sentence in Quick Reference, "Language of Clear Sight": "I'm open to a mutual repair. I'm not open to a one-sided one."
 
-**Guards:** (1) Responsibility stays unconditional. The reader owns their part either way; only the repair depends on the other person. (2) Someone who did serious harm could misuse it, to demand an apology for a proportional reaction. Anger that fits what happened owes nothing. Only the part that was too much does.
+**Guards:** (1) Responsibility stays unconditional. The reader owns their part either way; only the repair depends on the other person. (2) Someone who did serious harm could misuse it, to demand an apology for a proportional reaction. Anger that fits what happened owes nothing. Only the part that was too much does. (3) Timing. `i-made-a-mistake.md` says to keep the focus on the person you hurt in that first conversation and bring your own hurt separately. Said in the first minute, "mutual repair" can land as "you owe me too."
 
 **Privacy:** no names and no facts about a real event.
 
